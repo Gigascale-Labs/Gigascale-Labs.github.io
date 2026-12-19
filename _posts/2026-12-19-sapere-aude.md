@@ -1,5 +1,5 @@
 ---
-title: 'AI Advice and the Wisdom of Crowds: _Sapere Aude_'
+title: '_Sapere Aude_, AI Advice and the Wisdom of Crowds'
 date: 2026-12-19
 author_profile: true
 permalink: /posts/2026/12/sapere-aude/
